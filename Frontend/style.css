@@ -1,0 +1,67 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    display: flex;
+    background-color: #000000;
+    backdrop-filter: blur(8px);
+    height: 100vh;
+}
+
+.group{
+    width: 66%;
+    height: auto;
+    background-image: url(../Assets/table.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+}
+
+.opponent_card{
+    display: flex;
+    gap: .5em;
+    align-items: center;
+    justify-content: center;
+}
+
+.user_card{
+    display: flex;
+    gap: .5em;
+    align-items: center;
+    justify-content: center;
+    z-index: 1;
+    margin-bottom: 4em;
+}
+
+.cards {
+    flex: 0 1 4em;
+    padding: 0px;
+    border: 2px solid black;
+    cursor: pointer;
+    height: 6em;
+    margin-top: 4em;
+    background-image: url(../Assets/Back_of_the_card.png);
+    background-size: cover;
+    
+}
+
+.cards img{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+.user_card .cards:hover{
+    transform: scale(1.1);
+    transition: all 0.2s ease-in-out 0.2s;
+}
+
+body::-webkit-scrollbar {
+    display: none;
+}

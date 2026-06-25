@@ -1,0 +1,18 @@
+{
+    "cards":{
+        "emperorSide":[
+            {"id": "emp",  "title": "Emperor", "image": "../Assets/Emperor.png"},
+            {"id": "cit1", "title": "Citizen", "image": "../Assets/Citizen 1.png"},
+            {"id": "cit2", "title": "Citizen", "image": "../Assets/Citizen 1.png"},
+            {"id": "cit3", "title": "Citizen", "image": "../Assets/Citizen 1.png"},
+            {"id": "cit4", "title": "Citizen", "image": "../Assets/Citizen 1.png"}
+        ],
+        "slaveSide": [
+            {"id": "slave", "title": "Slave",  "image": "../Assets/Slave.png"},
+            {"id": "cit1", "title": "Citizen", "image": "../Assets/Citizen 1.png"},
+            {"id": "cit2", "title": "Citizen", "image": "../Assets/Citizen 1.png"},
+            {"id": "cit3", "title": "Citizen", "image": "../Assets/Citizen 1.png"},
+            {"id": "cit4", "title": "Citizen", "image": "../Assets/Citizen 1.png"}
+        ]
+    }
+}
